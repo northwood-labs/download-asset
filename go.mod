@@ -3,7 +3,7 @@ module github.com/northwood-labs/download-asset
 go 1.26.11
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/google/go-github/v60 v60.0.0
 	github.com/hashicorp/go-version v1.9.0
 	github.com/lithammer/dedent v1.1.0
